@@ -1,7 +1,5 @@
 # **Welcome to my wiki ! ^_^** #
 
-![xxx](https://github.com/xiongbigboss/Wiki/blob/master/images/1001096.jpg)
-
 ![xxx](https://github.com/RedFalsh/Wiki/wiki/images/135609.jpg)
 
 #我的主页 [Github_HomePage](https://github.com/RedFalsh)
