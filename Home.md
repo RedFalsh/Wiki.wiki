@@ -2,6 +2,8 @@
 
 ![xxx](https://github.com/xiongbigboss/Wiki/blob/master/images/1001096.jpg)
 
+![xxx](images/135609.jpg)
+
 #我的主页 [Github_HomePage](https://github.com/RedFalsh)
 
 #我的wiki主页 [Wiki_HomePage](https://github.com/RedFalsh/Wiki/wiki/Home)
