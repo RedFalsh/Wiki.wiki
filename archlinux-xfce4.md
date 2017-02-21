@@ -1,3 +1,6 @@
+***
+
+
 ###查看磁盘：
 
 `fdisk -l`
@@ -167,23 +170,23 @@ pacman -S xorg
 
 `nano .xinitrc`
 
-`#twn &`
+> #twn &
 
-`#...`
+> #...
 
-`#...`
+> #...
 
-`#..`
+> #..
 
-`exec xfce4-session`
+> exec xfce4-session
 
 ###修改slim配置：
 
->`nano /etc/slim.conf`
+> `nano /etc/slim.conf`
 
->###登录主题更换
+> ###登录主题更换
 
->`current_theme archlinux-soft-grey`
+> `current_theme archlinux-soft-grey`
 
 ##注：安装完成后只能登录root，不知道为什么不能登录用户
    
@@ -216,9 +219,12 @@ pacman -S xorg
 ###yaourt:
 `sudo nano /etc/pacman.conf`
 
-> `[archlinuxcn]`
-> `SigLevel = Optional TrustedOnly`
-> `Server   =  http://repo.archlinuxcn.org/$arch`
+> [archlinuxcn]
+
+> SigLevel = Optional TrustedOnly
+
+> Server   =  http://repo.archlinuxcn.org/$arch
+
   
 `sudo pacman -Sy yaourt fakeroot`
 
