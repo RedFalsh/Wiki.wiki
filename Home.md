@@ -16,4 +16,13 @@
 
 #Linux系统开发
 > ##[archlinux](https://www.baidu.com)
-> ##[xfce4](https://www.baidu.com)
+> * [系统搭建过程](https://www.baidu.com)
+> * [xfce4------------桌面](https://wiki.archlinux.org/index.php/Xfce)
+> * [kde--------------桌面](https://wiki.archlinux.org/index.php/KDE)
+> * [gnome------------桌面](https://wiki.archlinux.org/index.php/GNOME)
+> * [lxde-------------桌面](https://wiki.archlinux.org/index.php/LXDE)
+> * [compiz-----------3D特效桌面](https://wiki.archlinux.org/index.php/Compiz)
+> * [cairo-dock-------3D特效图标托盘](https://wiki.archlinux.org/index.php/Cairo-Dock)
+> * [Conky------------CPU、内存、天气等管理显示软件](https://wiki.archlinux.org/index.php/Conky)
+
+
