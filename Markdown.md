@@ -1,12 +1,12 @@
-<span id="jump">#导语</span>
+
 
 #Markdown语法
 
 
 
-[导语](#jump)
+* [导语](#1)
 
-* [1.导语](#1)
+* [1.导语](#zzz)
 
 * [1.导语](##1)
 
@@ -19,7 +19,7 @@
 
 ###Markdown 文档
 
-<h2 id="1">1.语法示例</h2>
+<h2 id="zzz">1.语法示例</h2>
 
 * [创始人 John Gruber 的 Markdown 语法说明](http://daringfireball.net/projects/markdown/syntax)
 * [Markdown 中文版语法说明](http://wowubuntu.com/markdown/#list)
