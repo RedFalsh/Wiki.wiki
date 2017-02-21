@@ -1,16 +1,31 @@
+<span id="jump">#导语</span>
+
 #Markdown语法
-##导语
+
+
+
+[导语](#jump)
+
+* [1.导语](#1)
+
+* [1.导语](##1)
+
+* [1.导语](##1)
+
+#导语
 **Markdown 是一种轻量级的「标记语言」，它的优点很多，目前也被越来越多的写作爱好者，撰稿者广泛使用。看到这里请不要被「标记」、「语言」所迷惑，Markdown 的语法十分简单。常用的标记符号也不超过十个，这种相对于更为复杂的 HTML 标记语言来说，Markdown 可谓是十分轻量的，学习成本也不需要太多，且一旦熟悉这种语法规则，会有一劳永逸的效果。**
 
 ##认识 Markdown
 
 ###Markdown 文档
 
+<h2 id="1">1.语法示例</h2>
 
 * [创始人 John Gruber 的 Markdown 语法说明](http://daringfireball.net/projects/markdown/syntax)
 * [Markdown 中文版语法说明](http://wowubuntu.com/markdown/#list)
 
-##使用 Markdown 的优点
+#2使用 Markdown 的优点
+
 
 * 专注你的文字内容而不是排版样式，安心写作。
 * 轻松的导出 HTML、PDF 和本身的 .md 文件。
