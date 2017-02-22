@@ -11,6 +11,10 @@
 
 > ##[Markdown](https://github.com/RedFalsh/Wiki/wiki/Markdown)
 
+> ##[Python](https://github.com/RedFalsh/Wiki/wiki/Python)
+
+> * [Python-Excel](https://github.com/RedFalsh/Wiki/wiki/Python-Excel)
+
 #嵌入式开发
 > ##[raspiberry](https://www.baidu.com)
 
