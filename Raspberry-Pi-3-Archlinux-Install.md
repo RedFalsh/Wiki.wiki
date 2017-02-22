@@ -5,7 +5,7 @@
 >###[Google安装教程](https://www.zybuluo.com/yangxuan/note/344907)
 
 - [Install](#Install)
-
+    - [seticon](#seticon)
 
 
 
@@ -54,8 +54,11 @@ create second partition (n, p, 2, enter, enter), then write and exit (w)
 
 add:
 
-#Install
+Install
 -----
+
+seticon
+------
 
 ```
 /dev/mmcblk0p2 / f2fs defaults,noatime,discard 0 0
