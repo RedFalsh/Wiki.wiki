@@ -1,8 +1,8 @@
 #archlinux参考
 
-##[archlinux官网安装教程](https://archlinuxarm.org/platforms/armv8/broadcom/raspberry-pi-3)
+>###[archlinux官网安装教程](https://archlinuxarm.org/platforms/armv8/broadcom/raspberry-pi-3)
 
-##[Google安装教程](https://www.zybuluo.com/yangxuan/note/344907)
+>###[Google安装教程](https://www.zybuluo.com/yangxuan/note/344907)
 
 
 #1.Install(prepare SD card)
