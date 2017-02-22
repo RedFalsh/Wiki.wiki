@@ -6,11 +6,15 @@
 
 ##目录
 
-- [Install(prepare SD card)](#Install(prepare SD card))
-    - [seticon](#seticon)
+- [1.Install](#1.Install)
+- [seticon](#seticon)
 
 
 ----
+
+1.Install
+-----
+
 
 (The installation is based on use f2fs as RPi rootfs, if you don't need f2fs, please check archlinux arm installation page)
 
@@ -57,11 +61,7 @@ create second partition (n, p, 2, enter, enter), then write and exit (w)
 
 add:
 
-Install(prepare SD card)
------
 
-seticon
-------
 
 ```
 /dev/mmcblk0p2 / f2fs defaults,noatime,discard 0 0
