@@ -102,7 +102,7 @@ unmount:
 
 umount /mnt/boot /mnt/root
 
-#2.Init
+#Init
 
 on RPi:
 
@@ -127,7 +127,7 @@ switch to user alarm:
 
 `su alarm`
 
-#3.packer
+#packer
 
 `sudo pacman -S packer`
 change packer default editor:
@@ -141,7 +141,7 @@ change to：
 
 `${EDITOR:-nano} "$2"`
 
-#4.Desktop
+#Desktop
 
 `sudo pacman -S xorg-server xf86-video-fbdev xorg-xrefresh`
 
@@ -236,7 +236,7 @@ Current=archlinux-simplyblack
 
 if you prefer official icons, you can find it in Raspbian Jessie, /usr/share/raspberrypi-artwork/raspitr.png
 
-#5.Bluetooth
+#Bluetooth
 
 `packer -S yaourt blueman bluez-utils`
 
@@ -258,7 +258,7 @@ If you need to connect a bluetooth headset, then you need install more package
 
 `sudo pacman -Syu pulseaudio-alsa pulseaudio-bluetooth pavucontrol bluez bluez-libs bluez-utils bluez-firmware gstreamer0.10-good-plugins`
 
-#6.Wi-Fi
+#WiFi
 
 `sudo pacman -Syu networkmanager network-manager-applet`
 
@@ -274,7 +274,7 @@ check if wlan0 is up
 
 then edit your wireless network in NetworkManager
 
-#7.Locale
+#Locale
 
 `sudo nano /etc/locale.gen`
 
@@ -291,7 +291,7 @@ export LANG=en_US.UTF-8
 export LC_ALL=en_US.UTF-8
 ```
 
-#8.FFmpeg with MMAL
+#FFmpeg with MMAL
 
 FFmpeg with MMAL support make you can watch 480p on Youtube with Chromium, and improve local player (like mpv) performance. 
 You should install it before Chromium and mpv.
@@ -416,13 +416,13 @@ sudo pacman -S openjpeg2
 
 [sources](https://aur.archlinux.org/packages/lib32-ffmpeg/)
 
-#9.Chromium
+#Chromium
 
 the lastest version 52.0.2743.116-1 should work, so just:
 
 `sudo pacman -S chromium`
 
-#10.Disable screen saver blanking
+#Disable screen saver blanking
 
 `xset q`
 
@@ -440,7 +440,7 @@ then disable DPMS and prevent screen from blanking:
 
 source: [wiki](https://wiki.archlinux.org/index.php/Display_Power_Management_Signaling#Disable_DPMS_and_prevent_screen_from_turning_off)
 
-#11.Window tiling
+#Window tiling
 
 Windows Manager -> Advanced -> Wrap workspaces when reaching the screen edge
 
@@ -450,7 +450,7 @@ Windows Manager Tweaks -> Accessibility
 
 check: Automatically tile windows when moving toward the screen edge
 
-#12.Conky
+#Conky
 
 `packer -S conky-lua conky-manager`
 
@@ -464,7 +464,7 @@ you can edit the file manually in a text editor
 
 here is some reference: [time/date](https://ubuntuforums.org/showthread.php?t=1943490&p=11778553#post11778553)
 
-#13.Powerline
+#Powerline
 
 What is [Powerline](https://github.com/powerline/powerline)?
 
@@ -546,7 +546,7 @@ set laststatus=2
 set t_Co=256
 ```
 
-#14.backup/migration
+#backup/migration
 
 For f2fs rootfs, rsync is a better way to migrate full system than dd, it allows for a different size, partition table and filesystem to be used, and won't got permissions issues like use cp -a.
 
@@ -555,7 +555,7 @@ For f2fs rootfs, rsync is a better way to migrate full system than dd, it allows
 
 If you rootfs is ext4, maybe you can try this scripts from raspberrypi official forums user jinx. It should also works on archlinux arm.
 
-#15.Samba
+#Samba
 
 Creating a share:
 
@@ -573,7 +573,7 @@ access samba shares through Thunar:
 
 `sudo pacman -S gvfs-smb`
 
-#16.aria2
+#aria2
 
 `sudo pacman -S aria2`
 
