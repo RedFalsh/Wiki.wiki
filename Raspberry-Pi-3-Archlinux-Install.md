@@ -6,7 +6,7 @@
 
 ##目录
 
-- [1.Install](#install)
+- [1.Install](#1.install)
 - [Init](#seticon)
 
 
