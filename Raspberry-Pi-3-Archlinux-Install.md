@@ -6,13 +6,14 @@
 
 ##目录
 
-- [1.Install](#1)
+- [1. Install](#1)
+    - - [1.1 Install](#1.1)
 
 
 
+1.Install
 
-#1.Install
-
+1.1 Install
 
 
 (The installation is based on use f2fs as RPi rootfs, if you don't need f2fs, please check archlinux arm installation page)
