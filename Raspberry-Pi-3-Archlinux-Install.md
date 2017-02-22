@@ -4,6 +4,8 @@
 
 >###[Google安装教程](https://www.zybuluo.com/yangxuan/note/344907)
 
+- [Install](#intro)
+
 
 #1.Install(prepare SD card)
 
@@ -29,6 +31,8 @@ create second partition (n, p, 2, enter, enter), then write and exit (w)
 
 (you need to install f2fs-tools)
 
+Intro
+-----
 
 `sudo mkfs.f2fs /dev/sdX2`
 
