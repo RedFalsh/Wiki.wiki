@@ -10,7 +10,6 @@
 - [seticon](#seticon)
 
 
-----
 
 1.Install
 -----
