@@ -6,8 +6,8 @@
 
 ##目录
 
-- [Install](#Install)
-- [seticon](#seticon)
+- [Install](#install)
+- [Init](#seticon)
 
 
 
