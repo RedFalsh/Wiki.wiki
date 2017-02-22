@@ -17,10 +17,12 @@
 - [Chromium](#chromium)
 - [Disable screen saver blanking](#disable-screen-saver-blanking)
 - [Window tiling](#window-tiling)
-- [Conky](#conky)
-- [Conky](#conky)
-- [Conky](#conky)
-Powerline
+- [Powerline](#powerline)
+- [backup/migration](#backup/migration)
+- [Samba](#samba)
+- [aria2](#aria2)
+
+
 
 #Install
 
