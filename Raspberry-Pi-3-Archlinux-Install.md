@@ -14,9 +14,14 @@
 - [WIFI](#wifi)
 - [Local](#local)
 - [FFmpeg with MMAL](#ffmpeg-with-mmal)
-- [Local](#local)
-- [Local](#local)
-Chromium
+- [Chromium](#chromium)
+- [Disable screen saver blanking](#disable-screen-saver-blanking)
+- [Window tiling](#window-tiling)
+- [Conky](#conky)
+- [Conky](#conky)
+- [Conky](#conky)
+Powerline
+
 #Install
 
 (The installation is based on use f2fs as RPi rootfs, if you don't need f2fs, please check archlinux arm installation page)
