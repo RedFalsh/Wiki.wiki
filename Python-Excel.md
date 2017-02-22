@@ -1,5 +1,5 @@
 #参考
-[1](http://www.jb51.net/article/60510.htm)
+[python中使用xlrd、xlwt操作excel表格详解](http://www.jb51.net/article/60510.htm)
 
 ##python读excel——xlrd
 
