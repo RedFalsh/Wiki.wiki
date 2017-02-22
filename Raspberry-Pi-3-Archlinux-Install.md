@@ -18,7 +18,7 @@
 - [Disable screen saver blanking](#disable-screen-saver-blanking)
 - [Window tiling](#window-tiling)
 - [Powerline](#powerline)
-- [backup/migration](#backup//migration)
+- [backup and migration](#backup and migration)
 - [Samba](#samba)
 - [aria2](#aria2)
 
@@ -546,7 +546,7 @@ set laststatus=2
 set t_Co=256
 ```
 
-#backup/migration
+#backup and migration
 
 For f2fs rootfs, rsync is a better way to migrate full system than dd, it allows for a different size, partition table and filesystem to be used, and won't got permissions issues like use cp -a.
 
