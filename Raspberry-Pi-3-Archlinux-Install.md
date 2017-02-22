@@ -7,11 +7,10 @@
 ##目录
 
 - [1.Install](#1)
-    - - [1.1Installa](#1.1)
+    - [1.1Installa](#1.1)
 
 
 <h2 id="1">1.Install</h2>
-
 
 
 
