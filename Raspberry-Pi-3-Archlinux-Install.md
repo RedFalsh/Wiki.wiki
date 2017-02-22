@@ -7,11 +7,17 @@
 ##目录
 
 - [Install](#install)
-
-
+- [Init](#init)
+- [Packer](#packer)
+- [Desktop](#desktop)
+- [Bluetooth](#bluetooth)
+- [WIFI](#wifi)
+- [Local](#local)
+- [FFmpeg with MMAL](#ffmpeg-with-mmal)
+- [Local](#local)
+- [Local](#local)
+Chromium
 #Install
-----
-
 
 (The installation is based on use f2fs as RPi rootfs, if you don't need f2fs, please check archlinux arm installation page)
 
