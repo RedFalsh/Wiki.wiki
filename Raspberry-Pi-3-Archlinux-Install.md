@@ -54,7 +54,7 @@ create second partition (n, p, 2, enter, enter), then write and exit (w)
 
 add:
 
-#1.Install(prepare SD card)
+#Install
 -----
 
 ```
