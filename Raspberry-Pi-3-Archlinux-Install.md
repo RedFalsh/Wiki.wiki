@@ -359,7 +359,7 @@ Skip package from being upgraded:
 
 add:
 
-``
+```
 IgnorePkg = ffmpeg
 ```
 
