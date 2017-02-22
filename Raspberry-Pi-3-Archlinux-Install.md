@@ -4,10 +4,10 @@
 
 >###[Google安装教程](https://www.zybuluo.com/yangxuan/note/344907)
 
-- [Install](#intro)
+- [Install](#Install)
 
 
-#1.Install(prepare SD card)
+
 
 (The installation is based on use f2fs as RPi rootfs, if you don't need f2fs, please check archlinux arm installation page)
 
@@ -31,8 +31,7 @@ create second partition (n, p, 2, enter, enter), then write and exit (w)
 
 (you need to install f2fs-tools)
 
-Intro
------
+
 
 `sudo mkfs.f2fs /dev/sdX2`
 
@@ -54,6 +53,9 @@ Intro
 
 
 add:
+
+#1.Install(prepare SD card)
+-----
 
 ```
 /dev/mmcblk0p2 / f2fs defaults,noatime,discard 0 0
