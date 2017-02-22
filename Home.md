@@ -16,7 +16,9 @@
 > * [Python-Excel](https://github.com/RedFalsh/Wiki/wiki/Python-Excel)
 
 #嵌入式开发
-> ##[raspiberry](https://www.baidu.com)
+> ##[raspiberry](https://www.raspberrypi.org/)
+
+> * [Raspberry Pi 3 Archlinux Install](https://github.com/RedFalsh/Wiki/wiki/Raspberry Pi 3 Archlinux Install)
 
 #Linux系统开发
 > ##[archlinux](https://www.baidu.com)
