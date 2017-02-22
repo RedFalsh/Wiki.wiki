@@ -6,12 +6,12 @@
 
 ##目录
 
-- [Install](#install)
+- [1.Install](#install)
 - [Init](#seticon)
 
 
 
-Install
+1.Install
 -----
 
 
