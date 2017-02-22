@@ -18,7 +18,7 @@
 - [Disable screen saver blanking](#disable-screen-saver-blanking)
 - [Window tiling](#window-tiling)
 - [Powerline](#powerline)
-- [backup and migration](#backup and migration)
+- [backup and migration](#backup-and-migration)
 - [Samba](#samba)
 - [aria2](#aria2)
 
