@@ -23,6 +23,18 @@
 
 - [RASPBIAN](https://www.raspberrypi.org/downloads/raspbian/)
     - [python3 matplotlib pyqt5 install](http://blog.csdn.net/xqf1528399071/article/details/52248023)
+    - [noVNC安装测试步骤（web远程vnc访问）](http://blog.csdn.net/xqf1528399071/article/details/52742990)
+    - [修改树莓派软件源](http://blog.csdn.net/xqf1528399071/article/details/52880012)
+    - [开源堡垒机Gate One的安装、配置笔记（远程web访问）](http://blog.csdn.net/xqf1528399071/article/details/52742680)
+    - [cx_Freeze打包Python3程序（工程文件）](http://blog.csdn.net/xqf1528399071/article/details/52604610)
+    - [python3+pyqt5+matplotlib环境搭建](http://blog.csdn.net/xqf1528399071/article/details/52248023)
+    - [树莓派VNC远程桌面操作](http://blog.csdn.net/xqf1528399071/article/details/52192016)
+    - [linux中终端控制键Ctrl+C,Ctrl+Z,Ctrl+D的使用场合](http://blog.csdn.net/xqf1528399071/article/details/52191913)
+    - [Linux如何查看进程、杀死进程、启动进程等常用命令](http://blog.csdn.net/xqf1528399071/article/details/52191833)
+    - [udev 根据设备ID等信息固定串口号](http://blog.csdn.net/xqf1528399071/article/details/52191637)
+    - [树莓派开机LOGO设置](http://blog.csdn.net/xqf1528399071/article/details/52191335)
+
+
 
 #Linux系统开发
 > ##[archlinux](https://www.baidu.com)
