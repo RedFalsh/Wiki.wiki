@@ -5,6 +5,7 @@
 
 `fdisk -l`
 
+
 ###磁盘分区：
 
 `cfdisk /dev/sda`
