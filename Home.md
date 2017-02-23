@@ -18,11 +18,11 @@
 #嵌入式开发
 > ##[Raspberry Pi 3](https://www.raspberrypi.org/)
 
-- * [Archlinux](https://wiki.archlinux.org/index.php/Raspberry_Pi)
-    - * [Raspberry Pi 3 Archlinux Install](https://github.com/RedFalsh/Wiki/wiki/Raspberry Pi 3 Archlinux Install)
+- [Archlinux](https://wiki.archlinux.org/index.php/Raspberry_Pi)
+    - [Raspberry Pi 3 Archlinux Install](https://github.com/RedFalsh/Wiki/wiki/Raspberry Pi 3 Archlinux Install)
 
-- * [RASPBIAN](https://www.raspberrypi.org/downloads/raspbian/)
-    - * [python3 matplotlib pyqt5 install](http://blog.csdn.net/xqf1528399071/article/details/52248023)
+- [RASPBIAN](https://www.raspberrypi.org/downloads/raspbian/)
+    - [python3 matplotlib pyqt5 install](http://blog.csdn.net/xqf1528399071/article/details/52248023)
 
 #Linux系统开发
 > ##[archlinux](https://www.baidu.com)
