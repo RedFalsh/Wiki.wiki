@@ -1,24 +1,31 @@
 ﻿# Home #
 
+-------
+
 ![xxx](https://github.com/RedFalsh/Wiki/wiki/images/135609.jpg)
 
-#我的主页 [Github_HomePage](https://github.com/RedFalsh)
+------
 
-#我的wiki主页 [Wiki_HomePage](https://github.com/RedFalsh/Wiki/wiki/Home)
+# 我的主页 [Github_HomePage](https://github.com/RedFalsh) 
+
+# 我的wiki主页 [Wiki_HomePage](https://github.com/RedFalsh/Wiki/wiki/Home)
 
 -------
 
 #编程语言
 
 - ##[Markdown](https://github.com/RedFalsh/Wiki/wiki/Markdown)
-    
-    - [Windows平台：CMD markdown](http://yun.baidu.com/s/1qWyWMtA?errno=0&errmsg=Auth%20Login%20Sucess&stoken=2e2337267300232c636a7d951fb4c11b7ef9e25cac1de3034fc279741c774cd578f14e04274e35b6320415f59bc4d8bbd4f80e2ca1bd700645fd2596d62805064998becec700&bduss=356ae15c9ff11e65b529b9b2f57a8a6bb10ceb8b7cec0364f1f04fa106cbd18c95622a655b75d76302c5c82ad9765950359d3d1eeecd2094a75e557da6451b6e94467e78738eea69045eb1bd4cc436885bbd9dbf64e1e072f54e00534884a0761361a35340159f85841bd65d3b93898c8604a7a118296f615171bf8a57eca49948ae150eceff66a908a68f9a063b7f4be689810a4e8d924b2528046eef8d908c64c15b5c65583d6310788519cd107eb47ddcca9fb19079305ef0b09e86b079752c9954f6c33f&ssnerror=0#path=%252F%25E8%25BD%25AF%25E4%25BB%25B6%252FCmd%2520Markdown)
-    - [Mac平台](http://25.io/mou/)
-    - [Chrome浏览器插件](https://chrome.google.com/webstore/detail/markdown-here/elifhakcjgalahccnjkneoccemfahfoa)
-    - [浏览器](https://www.zybuluo.com/mdeditor)
+    - [Cmd Markdown 语法使用手册](https://www.zybuluo.com/mdeditor?url=https%3A%2F%2Fwww.zybuluo.com%2Fstatic%2Feditor%2Fmd-help.markdown)
+    - [Cmd Markdown 下载和网站](https://www.zybuluo.com/mdeditor)
+        - [Windows平台：CMD markdown](http://yun.baidu.com/s/1qWyWMtA?errno=0&errmsg=Auth%20Login%20Sucess&stoken=2e2337267300232c636a7d951fb4c11b7ef9e25cac1de3034fc279741c774cd578f14e04274e35b6320415f59bc4d8bbd4f80e2ca1bd700645fd2596d62805064998becec700&bduss=356ae15c9ff11e65b529b9b2f57a8a6bb10ceb8b7cec0364f1f04fa106cbd18c95622a655b75d76302c5c82ad9765950359d3d1eeecd2094a75e557da6451b6e94467e78738eea69045eb1bd4cc436885bbd9dbf64e1e072f54e00534884a0761361a35340159f85841bd65d3b93898c8604a7a118296f615171bf8a57eca49948ae150eceff66a908a68f9a063b7f4be689810a4e8d924b2528046eef8d908c64c15b5c65583d6310788519cd107eb47ddcca9fb19079305ef0b09e86b079752c9954f6c33f&ssnerror=0#path=%252F%25E8%25BD%25AF%25E4%25BB%25B6%252FCmd%2520Markdown)
+        - [Mac平台](http://25.io/mou/)
+        - [Chrome浏览器插件](https://chrome.google.com/webstore/detail/markdown-here/elifhakcjgalahccnjkneoccemfahfoa)
+        - [浏览器](https://www.zybuluo.com/mdeditor)
 
 - ##[Python](https://github.com/RedFalsh/Wiki/wiki/Python)
     - [Python-Excel](https://github.com/RedFalsh/Wiki/wiki/Python-Excel)
+
+----------
 
 #嵌入式开发
 - ##[Raspberry Pi 3](https://www.raspberrypi.org/)
@@ -40,6 +47,7 @@
         - [树莓派开机LOGO设置](http://blog.csdn.net/xqf1528399071/article/details/52191335)
 
 
+--------------
 
 #Linux系统开发
 
@@ -53,5 +61,9 @@
     - [compiz-----------3D特效桌面](https://wiki.archlinux.org/index.php/Compiz)
     - [cairo-dock-------3D特效图标托盘](https://wiki.archlinux.org/index.php/Cairo-Dock)
     - [Conky------------CPU、内存、天气等管理显示软件](https://wiki.archlinux.org/index.php/Conky)
+    - [remarkable-------linux下markdown编辑工具](https://aur.archlinux.org/packages/remarkable)
+    - [numix------------aur下桌面主题和图标等](https://aur.archlinux.org/packages/remarkable)
+    
 
 
+  [1]: http://static.zybuluo.com/RedFalsh/kw16sg7amiws5ie18l323hx1/u=3992886387,4211297533&fm=214&gp=0.jpg
