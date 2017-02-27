@@ -30,8 +30,9 @@
 #嵌入式开发
 - ##[Raspberry Pi 3](https://www.raspberrypi.org/)
 
-    - [Archlinux](https://wiki.archlinux.org/index.php/Raspberry_Pi)
+    - [Archlinux](https://wiki.archlinux.org/index.php/Raspberry_Pi)    
         - [Raspberry Pi 3 Archlinux Install](https://github.com/RedFalsh/Wiki/wiki/Raspberry-Pi-3-Archlinux-Install)
+        
 
     - [RASPBIAN](https://www.raspberrypi.org/downloads/raspbian/)
         - [python3 matplotlib pyqt5 install](http://blog.csdn.net/xqf1528399071/article/details/52248023)
@@ -51,19 +52,30 @@
 
 #Linux系统开发
 
-- [archlinux](https://www.baidu.com)
+- [Archlinux](https://www.archlinux.org/)
 
-    - [系统搭建过程](https://www.baidu.com)
-    - [xfce4------------桌面](https://wiki.archlinux.org/index.php/Xfce)
-    - [kde--------------桌面](https://wiki.archlinux.org/index.php/KDE)
-    - [gnome------------桌面](https://wiki.archlinux.org/index.php/GNOME)
-    - [lxde-------------桌面](https://wiki.archlinux.org/index.php/LXDE)
-    - [compiz-----------3D特效桌面](https://wiki.archlinux.org/index.php/Compiz)
-    - [cairo-dock-------3D特效图标托盘](https://wiki.archlinux.org/index.php/Cairo-Dock)
-    - [Conky------------CPU、内存、天气等管理显示软件](https://wiki.archlinux.org/index.php/Conky)
-    - [remarkable-------linux下markdown编辑工具](https://aur.archlinux.org/packages/remarkable)
-    - [numix------------aur下桌面主题和图标等](https://aur.archlinux.org/packages/remarkable)
+    - [系统搭建过程](https://github.com/RedFalsh/Wiki/wiki/archlinux-xfce4)
     
+    - [桌面](https://wiki.archlinux.org/index.php/Xfce)
+        - [xfce4------------桌面](https://wiki.archlinux.org/index.php/Xfce)
+        - [kde--------------桌面](https://wiki.archlinux.org/index.php/KDE)
+        - [gnome------------桌面](https://wiki.archlinux.org/index.php/GNOME)
+        - [lxde-------------桌面](https://wiki.archlinux.org/index.php/LXDE)
+
+    - [桌面美化]()
+    
+        - [compiz-----------3D特效桌面](https://wiki.archlinux.org/index.php/Compiz)
+        - [cairo-dock-------3D特效图标托盘](https://wiki.archlinux.org/index.php/Cairo-Dock)
+        - [Conky------------CPU、内存、天气等管理显示软件](https://wiki.archlinux.org/index.php/Conky)
+        - [remarkable-------linux下markdown编辑工具](https://aur.archlinux.org/packages/remarkable)
+        - [numix------------aur下桌面主题和图标等](https://aur.archlinux.org/packages/remarkable)
+    
+    - [wifi无线网络](https://wiki.archlinux.org/index.php/Wireless_network_configuration_(%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87)#.E8.AE.BE.E5.A4.87.E9.A9.B1.E5.8A.A8)
+    
+        - [Wireless network configuration----网络监测方案](https://wiki.archlinux.org/index.php/Wireless_network_configuration_(%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87)#.E8.AE.BE.E5.A4.87.E9.A9.B1.E5.8A.A8)
+        - [NetworkManager----检测网络、自动连接网络的程序](https://wiki.archlinux.org/index.php/NetworkManager)
+        - [Wicd----是 NetworkManager 的一个功能相似的替代](https://wiki.archlinux.org/index.php/Wicd_(%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87)#.E5.9F.BA.E7.A1.80.E8.BD.AF.E4.BB.B6.E5.8C.85)
+
 
 
   [1]: http://static.zybuluo.com/RedFalsh/kw16sg7amiws5ie18l323hx1/u=3992886387,4211297533&fm=214&gp=0.jpg
